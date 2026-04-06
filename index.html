@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>圖形化河內塔互動遊戲</title>
+    <link rel="stylesheet" href="team105.css">
+</head>
+<body>
+    <h1>河內塔遊戲</h1>
+    <div class="set">
+        <div class="item">
+            <label>圓盤數量:</label>
+            <select id="disk-select"></select>
+        </div>
+
+        <div class="item">
+            <label>移動次數:</label>
+            <span id="move-count">0</span>
+        </div>
+
+        <div class="item">
+            <label>最少步數:</label>
+            <span id="min-moves">7</span>
+        </div>
+
+        <button id="restart-btn">重新開始</button>
+    </div>
+    <h4>目標:將所有圓盤移動右邊的柱子上</h4>
+    <h4>規則:一次只能移動一個圓盤，且不能將大圓盤放在小圓盤上</h4>
+
+    <div class="game">
+        <div class="row"></div>
+        <div class="tower">
+            <div class="t1">
+                <div class="label">A</div>
+                <div class="t"></div>
+            </div>
+            <div class="t2">
+                <div class="label">B</div>
+                <div class="t"></div>
+            </div>
+            <div class="t3">
+                <div class="label">C</div>
+                <div class="t"></div>
+            </div>
+        </div>
+    </div>
+    <script src="team105.js"></script>
+</body>
+</html>
